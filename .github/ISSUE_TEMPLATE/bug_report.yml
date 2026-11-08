@@ -1,0 +1,39 @@
+name: Bug report
+description: A file got the wrong name, a rename or undo failed, or the tool crashes.
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before you file:** issues are public. Don't attach personal photos or videos, and don't paste your API key.
+        File names and the exact command are usually enough; rename anything private first.
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Environment (`media-namer doctor` output)
+      description: Run `media-namer doctor` and paste the result. Check it first; it should not contain personal details.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: The exact error, or what went wrong (wrong name, file skipped, undo didn't restore...).
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The command you ran. Replace private folder and file names with made-up ones.
+      render: text
+      placeholder: media-namer ./holiday --apply
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
